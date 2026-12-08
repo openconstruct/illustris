@@ -1,0 +1,85 @@
+# slug	name	URIs	Suites	Components	key (url | hkp:FPR)	architectures
+mozilla	Mozilla (Firefox)	https://packages.mozilla.org/apt	mozilla	main	https://packages.mozilla.org/apt/repo-signing-key.gpg	amd64
+mozilla-thunderbird	Mozilla (Thunderbird)	https://packages.mozilla.org/apt	thunderbird-deb	main	https://packages.mozilla.org/apt/repo-signing-key.gpg	amd64
+google-chrome	Google Chrome	https://dl.google.com/linux/chrome/deb/	stable	main	https://dl.google.com/linux/linux_signing_key.pub	amd64
+microsoft-edge	Microsoft Edge	https://packages.microsoft.com/repos/edge	stable	main	https://packages.microsoft.com/keys/microsoft.asc	amd64
+brave-browser	Brave	https://brave-browser-apt-release.s3.brave.com/	stable	main	https://brave-browser-apt-release.s3.brave.com/brave-browser-archive-keyring.gpg	amd64
+opera	Opera	https://deb.opera.com/opera-stable/	stable	non-free	https://deb.opera.com/archive.key	amd64
+vivaldi	Vivaldi	https://repo.vivaldi.com/archive/deb/	stable	main	https://repo.vivaldi.com/archive/linux_signing_key.pub	amd64
+torproject	Tor Project	https://deb.torproject.org/torproject.org	trixie	main	https://deb.torproject.org/torproject.org/A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89.asc	amd64
+librewolf	LibreWolf	https://repo.librewolf.net	librewolf	main	https://repo.librewolf.net/pubkey.gpg	amd64
+mullvad	Mullvad	https://repository.mullvad.net/deb/stable	stable	main	https://repository.mullvad.net/deb/mullvad-keyring.asc	amd64
+element	Element (Matrix)	https://packages.element.io/debian/	default	main	https://packages.element.io/debian/element-io-archive-keyring.gpg	amd64
+slack	Slack	https://packagecloud.io/slacktechnologies/slack/debian/	jessie	main	https://packagecloud.io/slacktechnologies/slack/gpgkey	amd64
+mattermost	Mattermost	https://deb.packages.mattermost.com	stable	main	https://deb.packages.mattermost.com/pubkey.gpg	amd64
+session	Session (Oxen)	https://deb.oxen.io	trixie	main	https://deb.oxen.io/pub.gpg	amd64
+jami	Jami	https://dl.jami.net/nightly/debian_13/	jami	main	https://dl.jami.net/public-key.gpg	amd64
+signal	Signal	https://updates.signal.org/desktop/apt	xenial	main	https://updates.signal.org/desktop/apt/keys.asc	amd64
+wire	Wire	https://wire-app.wire.com/linux/debian	stable	main	https://wire-app.wire.com/linux/releases.key	amd64
+chatgpt	ChatGPT desktop (OpenAI)	https://persistent.oaistatic.com/codex-app-prod/linux/deb	stable	main	@host:chatgpt	amd64
+claude-desktop	Claude desktop (Anthropic)	https://downloads.claude.ai/claude-desktop/apt/stable	stable	main	https://downloads.claude.ai/claude-desktop/key.asc	amd64
+cursor	Cursor (Anysphere)	https://downloads.cursor.com/aptrepo	stable	main	https://downloads.cursor.com/keys/anysphere.asc	amd64
+devin-desktop	Devin Desktop (Cognition)	https://windsurf-stable.codeiumdata.com/wVxQEIWkwPUEAGf3/apt	stable	main	https://windsurf-stable.codeiumdata.com/wVxQEIWkwPUEAGf3/windsurf.gpg	amd64
+intel-oneapi	Intel oneAPI	https://apt.repos.intel.com/oneapi	all	main	https://apt.repos.intel.com/intel-gpg-keys/GPG-PUB-KEY-INTEL-SW-PRODUCTS.PUB	amd64
+rocm	AMD ROCm 7.2.4	https://repo.radeon.com/rocm/apt/7.2.4	noble	main	https://repo.radeon.com/rocm/rocm.gpg.key	amd64
+rocm-graphics	AMD ROCm 7.2.4 graphics	https://repo.radeon.com/graphics/7.2.4/ubuntu	noble	main	https://repo.radeon.com/rocm/rocm.gpg.key	amd64
+cuda	NVIDIA CUDA	https://developer.download.nvidia.com/compute/cuda/repos/debian13/x86_64/	/	-	https://developer.download.nvidia.com/compute/cuda/repos/debian13/x86_64/8793F200.pub	amd64
+winehq	WineHQ	https://dl.winehq.org/wine-builds/debian	trixie	main	https://dl.winehq.org/wine-builds/winehq.key	amd64 i386
+vscode	VS Code (Microsoft)	https://packages.microsoft.com/repos/code	stable	main	https://packages.microsoft.com/keys/microsoft.asc	amd64
+github-cli	GitHub CLI	https://cli.github.com/packages	stable	main	https://cli.github.com/packages/githubcli-archive-keyring.gpg	amd64
+sublime-text	Sublime Text	https://download.sublimetext.com/	apt/stable/	-	https://download.sublimetext.com/sublimehq-pub.gpg	amd64
+nodesource	NodeSource (Node.js 24 LTS)	https://deb.nodesource.com/node_24.x	nodistro	main	https://deb.nodesource.com/gpgkey/nodesource-repo.gpg.key	amd64
+docker	Docker	https://download.docker.com/linux/debian	trixie	stable	https://download.docker.com/linux/debian/gpg	amd64
+pgdg	PostgreSQL (PGDG)	https://apt.postgresql.org/pub/repos/apt	trixie-pgdg	main	https://www.postgresql.org/media/keys/ACCC4CF8.asc	amd64
+mongodb	MongoDB 8.0	https://repo.mongodb.org/apt/debian	trixie/mongodb-org/8.0	main	https://pgp.mongodb.com/server-8.0.asc	amd64
+mysql	Oracle MySQL 8.4 LTS	https://repo.mysql.com/apt/debian	trixie	mysql-8.4-lts mysql-tools	hkp:BCA43417C3B485DD128EC6D4B7B3B788A8D3785C	amd64
+mariadb	MariaDB 11.8	https://deb.mariadb.org/11.8/debian	trixie	main	https://mariadb.org/mariadb_release_signing_key.pgp	amd64
+redis	Redis	https://packages.redis.io/deb	trixie	main	https://packages.redis.io/gpg	amd64
+elastic	Elastic 8.x	https://artifacts.elastic.co/packages/8.x/apt	stable	main	https://artifacts.elastic.co/GPG-KEY-elasticsearch	amd64
+grafana	Grafana Labs	https://apt.grafana.com	stable	main	https://apt.grafana.com/gpg.key	amd64
+hashicorp	HashiCorp	https://apt.releases.hashicorp.com	trixie	main	https://apt.releases.hashicorp.com/gpg	amd64
+google-cloud-cli	Google Cloud SDK	https://packages.cloud.google.com/apt	cloud-sdk	main	https://packages.cloud.google.com/apt/doc/apt-key.gpg	amd64
+azure-cli	Microsoft Azure CLI	https://packages.microsoft.com/repos/azure-cli/	bookworm	main	https://packages.microsoft.com/keys/microsoft.asc	amd64
+kubernetes	Kubernetes v1.37	https://pkgs.k8s.io/core:/stable:/v1.37/deb/	/	-	https://pkgs.k8s.io/core:/stable:/v1.37/deb/Release.key	amd64
+virtualbox	Oracle VirtualBox	https://download.virtualbox.org/virtualbox/debian	trixie	contrib	https://www.virtualbox.org/download/oracle_vbox_2016.asc	amd64
+dbeaver	DBeaver CE	https://dbeaver.io/debs/dbeaver-ce	/	-	https://dbeaver.io/debs/dbeaver.gpg.key	amd64
+beekeeper-studio	Beekeeper Studio	https://deb.beekeeperstudio.io	stable	main	https://deb.beekeeperstudio.io/beekeeper.key	amd64
+helm	Helm (community apt)	https://packages.buildkite.com/helm-linux/helm-debian/any/	any	main	https://packages.buildkite.com/helm-linux/helm-debian/gpgkey	amd64
+typora	Typora	https://downloads.typora.io/linux	./	-	https://downloads.typora.io/typora.gpg	amd64
+bruno	Bruno	http://debian.usebruno.com/	bruno	stable	hkp:9FA6017ECABE0266	amd64
+tabby	Tabby	https://packagecloud.io/eugeny/tabby/debian/	trixie	main	https://packagecloud.io/eugeny/tabby/gpgkey	amd64
+wezterm	WezTerm (nightly)	https://apt.fury.io/wez/	*	*	https://apt.fury.io/wez/gpg.key	amd64
+warp	Warp	https://releases.warp.dev/linux/deb	stable	main	https://releases.warp.dev/linux/keys/warp.asc	amd64
+tableplus	TablePlus	https://deb.tableplus.com/debian/24	tableplus	main	https://deb.tableplus.com/apt.tableplus.com.gpg.key	amd64
+onlyoffice	ONLYOFFICE	https://download.onlyoffice.com/repo/debian	squeeze	main	https://download.onlyoffice.com/GPG-KEY-ONLYOFFICE	amd64
+insync	Insync	http://apt.insync.io/debian	trixie	non-free contrib	hkp:ACCAF35C	amd64
+resilio-sync	Resilio Sync	http://linux-packages.resilio.com/resilio-sync/deb	resilio-sync	non-free	https://linux-packages.resilio.com/resilio-sync/key.asc	amd64
+protonvpn	Proton VPN	https://repo.protonvpn.com/debian	stable	main	https://repo.protonvpn.com/debian/public_key.asc	amd64
+nordvpn	NordVPN	https://repo.nordvpn.com/deb/nordvpn/debian	stable	main	https://repo.nordvpn.com/gpg/nordvpn_public.asc	amd64
+ivpn	IVPN	https://repo.ivpn.net/stable/debian	generic	main	https://repo.ivpn.net/stable/debian/generic.gpg	amd64
+anydesk	AnyDesk	https://deb.anydesk.com/	all	main	https://keys.anydesk.com/repos/DEB-GPG-KEY	amd64
+teamviewer	TeamViewer	https://linux.teamviewer.com/deb	stable	main	https://linux.teamviewer.com/pubkey/currentkey.asc	amd64
+chrome-remote-desktop	Chrome Remote Desktop	https://dl.google.com/linux/chrome-remote-desktop/deb	stable	main	https://dl.google.com/linux/linux_signing_key.pub	amd64
+enpass	Enpass	https://apt.enpass.io/	stable	main	https://apt.enpass.io/keys/enpass-linux.key	amd64
+1password	1Password	https://downloads.1password.com/linux/debian/amd64	stable	main	https://downloads.1password.com/linux/keys/1password.asc	amd64
+spideroak	SpiderOak	https://apt.spideroak.com/debian/	stable	non-free	@release	amd64
+google-earth	Google Earth Pro	https://dl.google.com/linux/earth/deb/	stable	main	https://dl.google.com/linux/linux_signing_key.pub	amd64
+tailscale	Tailscale	https://pkgs.tailscale.com/stable/debian	trixie	main	https://pkgs.tailscale.com/stable/debian/trixie.noarmor.gpg	amd64
+syncthing	Syncthing	https://apt.syncthing.net/	syncthing	stable-v2	https://syncthing.net/release-key.gpg	amd64
+sunshine	Sunshine (LizardByte)	https://dl.cloudsmith.io/public/lizardbyte/stable/deb/debian	trixie	main	https://dl.cloudsmith.io/public/lizardbyte/stable/gpg.key	amd64
+steam	Valve (Steam)	https://repo.steampowered.com/steam/	stable	steam	https://repo.steampowered.com/steam/archive/stable/steam.gpg	amd64 i386
+jellyfin	Jellyfin	https://repo.jellyfin.org/debian	trixie	main	https://repo.jellyfin.org/jellyfin_team.gpg.key	amd64
+plex	Plex	https://repo.plex.tv/deb	public	main	hkp:B406F0897A39A570804260540A05F1E6E7AFD573	amd64
+spotify	Spotify	https://repository.spotify.com	stable	non-free	https://download.spotify.com/debian/pubkey_C85668DF69375001.gpg https://download.spotify.com/debian/pubkey_5384CE82BA52C83A.gpg https://download.spotify.com/debian/pubkey_6224F9941A8AA6D1.gpg	amd64
+unityhub	Unity Hub	https://hub.unity3d.com/linux/repos/deb	stable	main	https://hub.unity3d.com/linux/keys/public	amd64
+tvheadend	Tvheadend	https://dl.cloudsmith.io/public/tvheadend/tvheadend/deb/debian	trixie	main	https://dl.cloudsmith.io/public/tvheadend/tvheadend/gpg.key	amd64
+lutris	Lutris	https://download.opensuse.org/repositories/home:/strycore:/lutris/Debian_13/	./	-	https://download.opensuse.org/repositories/home:/strycore:/lutris/Debian_13/Release.key	amd64
+openrazer	OpenRazer	https://download.opensuse.org/repositories/hardware:/razer/Debian_13/	/	-	https://download.opensuse.org/repositories/hardware:/razer/Debian_13/Release.key	amd64
+mkvtoolnix	MKVToolNix	https://mkvtoolnix.download/debian/	trixie	main	https://mkvtoolnix.download/gpg-pub-moritzbunkus.gpg	amd64
+
+# --- Excluded: listed in external-repos doc but unusable on Debian 13 as of 2026-11-30 ---
+#EXCLUDED (vendor key bound with SHA1; Debian 13 apt (sqv) rejects it)	softmaker	SoftMaker Office / FreeOffice	https://shop.softmaker.com/repo/apt	stable	non-free	@release	amd64
+#EXCLUDED (vendor key bound with SHA1; Debian 13 apt (sqv) rejects it since 2026-02-01)	dropbox	Dropbox	http://linux.dropbox.com/debian	trixie	main	hkp:1C61A2656FB57B7E4DE0F4C1FC918B335044912E	amd64
+#EXCLUDED (Release.gpg is a binary (non-armored) detached signature; apt refuses it)	videolan-libdvdcss	VideoLAN (libdvdcss only)	https://download.videolan.org/pub/debian/stable/	./	-	https://download.videolan.org/pub/debian/videolan-apt.asc	amd64
+#EXCLUDED (vendor key bound with SHA1; Debian 13 apt (sqv) rejects it)	jagex	Jagex (RuneScape)	https://content.runescape.com/downloads/ubuntu	trusty	non-free	https://content.runescape.com/downloads/ubuntu/runescape.gpg.key	amd64
+#EXCLUDED (vendor key bound with SHA1; Debian 13 apt (sqv) rejects it)	keybase	Keybase	https://prerelease.keybase.io/deb	stable	main	hkp:222B85B0F90BE2D24CFEB93F47484E50656D16C7	amd64
